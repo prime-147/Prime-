@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animate</title>
+</head>
+<body style="background-color: cadetblue;"> 
+<div class="fade-in">
+Fade-in
+</div>
+
+<br>
+
+<div class="moveBox">
+moveBox
+</div>
+
+<br>
+
+<div class="rotate">
+Rotate
+</div>
+
+</body>
+<style>
+
+    .fade-in{ 
+        width: 200px; 
+        height: 200px; 
+        background-color: blanchedalmond; 
+        opacity: 0; 
+        animation: fadeIn 2s;}
+        @keyframes fadeIn {from{opacity: 0;}To{opacity: 1;}}
+
+    .moveBox{
+        width: 200px; 
+        height: 200px; 
+        background-color: blanchedalmond;
+animation: moveBox 3s infinite; position: relative;
+    }
+    @keyframes moveBox {from{left: 0;} to{left: 500px;}
+    }
+
+    .rotate{
+        width: 200px; 
+        height: 200px; 
+        background-color: blanchedalmond;
+        animation: rotateBox 2s infinite; }
+        @keyframes rotateBox {from{transform: rotate(0deg);} to {transform: rotate(360deg);}}
+
+    
+
+    </style>
+</html>
